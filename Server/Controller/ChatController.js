@@ -10,7 +10,7 @@ const client = new OpenAI({
 const sendMessage = async (req, res) => {
   try {
 
-    const { prompt } = req.body;  // user prompt from frontend
+    const { prompt } = req.body;  // user prompt come's from frontend
 
     if (!prompt) {
       return res.status(400).json({

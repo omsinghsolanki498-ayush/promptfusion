@@ -22,7 +22,7 @@ const Dashboard = () => {
 
   // AUTO SCROLL
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+   messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
   // AUTH CHECK

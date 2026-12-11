@@ -48,6 +48,7 @@ const register = async (req, res) => {
     });
 
   } catch (error) {
+
     console.log(error);
 
     return res.status(500).json({
@@ -98,6 +99,7 @@ const login = async (req, res) => {
     const token = jwt.sign({ id: existingUser._id , email: existingUser.email},  // create token with user._id and email
       process.env.JWT_SECRET, // secret key
       {expiresIn: "1d",}); // token expire in 1 day
+      
       res.cookie("token",token, {  // set cookie in user browser with token
         httpOnly: true,  // for security
         secure: true, // Set to true in production

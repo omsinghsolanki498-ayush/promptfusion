@@ -64,7 +64,7 @@ const Message = ({ role, content }) => {
             onClick={handleCopy}
             className="sm:hidden flex items-center gap-1 text-xs text-zinc-400"
           >
-            {copied ? <Check size={13} /> : <Copy size={13} />}
+            {copied ? <Check size={13} /> : <Copy size={3} />}
             {copied ? "Copied" : "Copy"}
           </button>
         </div>

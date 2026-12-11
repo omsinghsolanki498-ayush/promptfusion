@@ -4,7 +4,7 @@ import Register from "./Pages/Register";
 import Login from "./Pages/Login";
 import Dashboard from "./Pages/Dashboard";
 
-import PrivateRoute from "./Pages/protected";
+import PrivateRoute from "./Pages/protected"; 
 
 function App() {
 
